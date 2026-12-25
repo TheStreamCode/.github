@@ -10,7 +10,7 @@ This repository provides the default community health files for repositories own
 - `STANDARDS.md` is the contract. Every rule change belongs there first.
 - `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md` and `SUPPORT.md` are the inherited defaults
   for repositories that do not ship their own copy.
-- `FUNDING.yml` provides the default sponsor button.
+- `.github/FUNDING.yml` provides the default sponsor button.
 
 ## Invariants
 

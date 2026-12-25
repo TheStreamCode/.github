@@ -8,6 +8,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Moved `FUNDING.yml` to `.github/FUNDING.yml` as required by the standard.
 - Social preview: the standard now requires the GitHub default preview and forbids uploading a
   custom image.
 - Changelog: WordPress.org plugins may keep `readme.txt` and `changelog.txt` as the changelog of
